@@ -129,3 +129,23 @@ usuario ha de poder entrar al mismo a hacer cambios.
 ![imagen grupo ejemplo ](https://github.com/slopezv2/Unilearn/blob/master/Escenarios/grupo.png)
 ***
 
+## Escenario 7: Portabilidad de la plataforma a diferentes dispositivos
+### Descripción:
+El sistema debe ser portable con el fin de poder acceder a él desde diferentes dispositivos, tanto móviles como de escritorio.
+### Afecta:
+Diseño, Modelo de conexión a la plataforma.
+### Origen del estimulo:
+Un usuario desea ingresar al sitio tanto desde cu computadora personal, como de su tablet o smartphone.
+### Estímulo:
+Navegador de dispositivo móvil hace conexión con el servidor.
+### Entorno:
+Condiciones normales del servidor y la terminal del usuario cuenta con internet.
+### Artefacto:
+Test de conectividad por medio de varias terminales inteligentes con acceso a internet.
+### Respuesta:
+Página web desplegada.
+### Medida de respuesta:
+En caso de que la página cargue bien en el dispositivo, debe permitir el uso de todas las funcionalidades al usuario. En caso contrario, debe mostrar una página de error por incompatibilidad.
+
+![Imagen web responsive](https://github.com/slopezv2/Unilearn/blob/master/Prototipos/Web_Responsitive_modulos.png)
+***
