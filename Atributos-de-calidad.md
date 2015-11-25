@@ -59,3 +59,7 @@ Ninguna modificación en el estado de la pregunta.
 Se realizarán pruebas para intentar inyectar por la URL una modificación en las preguntas desde cada perfil en los cuestionarios.
 
 ![Imagen pregunta](https://github.com/slopezv2/Unilearn/blob/master/Escenarios/pregunta.png)
+
+***
+
+## Escenario 4
