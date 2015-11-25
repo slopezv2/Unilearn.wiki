@@ -148,4 +148,47 @@ Página web desplegada.
 En caso de que la página cargue bien en el dispositivo, debe permitir el uso de todas las funcionalidades al usuario. En caso contrario, debe mostrar una página de error por incompatibilidad.
 
 ![Imagen web responsive](https://github.com/slopezv2/Unilearn/blob/master/Prototipos/Web_Responsitive_modulos.png)
+
 ***
+
+## Escenario 8: Internacionalización de la aplicación
+### Descripción:
+El sistema debe ser capaz de enviar los datos en diferentes idiomas de acuerdo a las configuraciones del usuario con el fin de poder transmitir la información de forma entendible para él y que la barrera del idioma no sea un limitante para su uso.
+### Afecta:
+Accesibilidad, internacionalización, diseño, Almacenamiento de datos.
+### Origen del estimulo:
+La plataforma se habilita en otros países.
+### Estímulo:
+Persona que probablemente habla otro idioma en otra parte del mundo accede al portal.
+### Entorno:
+Condiciones normales del servidor y la terminal del usuario cuenta con internet.
+### Artefacto:
+Test de internacionalización con diferentes lugares e idiomas.
+### Respuesta:
+Página web traducida
+### Medida de respuesta:
+La plataforma debe estar disponible en español e inglés mínimamente.
+
+***
+
+## Escenario 9: Seguridad de la aplicación y la plataforma
+### Descripción:
+El sistema debe ser capaz de garantizar la protección de la información personal que los usuarios depositan en él.
+### Afecta:
+Desempeño, rendimiento, acceso a base de datos.
+### Origen del estimulo:
+La plataforma recibe datos sensibles de un usuario como datos personales.
+### Estímulo:
+Registro de datos personales por parte de un usuaurio.
+### Entorno:
+Condiciones normales del servidor sin bloqueos  y la terminal del usuario cuenta con internet y no está comprometida en términos de seguridad.
+### Artefacto:
+Test de cifrado de datos.
+### Respuesta:
+Entrega de datos cifrados
+### Medida de respuesta:
+Seguridad en los datos privados cifrados.
+
+***
+
+## Escenario 10:
