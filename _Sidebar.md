@@ -3,3 +3,4 @@
 
 * **[Descripción del problema](https://github.com/slopezv2/Unilearn/wiki/Definici%C3%B3n-del-problema)**
 * **[Atributos de calidad](https://github.com/slopezv2/Unilearn/wiki/Atributos-de-calidad)**
+* **[Visión de arquitectura](https://github.com/slopezv2/Unilearn/wiki/Visi%C3%B3n-de-arquitectura)**
