@@ -41,4 +41,21 @@ El servidor debe registrar, validar y notificar su registro.
 ***
 
 ## Escenario 3: Seguridad en los cuestionarios
+### Descripción:	 	 	
+Un usuario no debe poder modificar el estado de una pregunta por medio de la URL o el servicio expuesto.
+### Afecta:
+Seguridad, integridad, autenticidad.
+### Origen del Estímulo:		 	 	 	
+Un usuario que responde preguntas en cualquiera de los cursos.
+### Estímulo:    
+El usuario intenta modificar la URL de la pregunta.
+### Entorno:
+Condiciones normales de operación. La plataforma corre en el explorador del dispositivo  del cliente.
+### Artefacto:    	 	
+Cuestionarios o pregunta actual.
+### Respuesta:    
+Ninguna modificación en el estado de la pregunta.
+### Medida de la Respuesta:
+Se realizarán pruebas para intentar inyectar por la URL una modificación en las preguntas desde cada perfil en los cuestionarios.
 
+![Imagen pregunta](https://github.com/slopezv2/Unilearn/blob/master/Escenarios/pregunta.png)
