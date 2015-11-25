@@ -1,5 +1,5 @@
 # Bienvenidos a la wiki del proyecto Unilearn
 
+![Unilearn Logo](https://github.com/slopezv2/Unilearn/blob/master/Identidad%20Corporativa/unilearn.png)
 
-![Unilearn_Logo](https://onedrive.live.com/redir?resid=33A9DAEC925DA86B!5279&authkey=!AGjh1hkP2GTxVfk&v=3&ithint=photo%2cpng)
 
