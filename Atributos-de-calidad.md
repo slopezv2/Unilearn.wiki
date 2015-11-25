@@ -191,4 +191,20 @@ Seguridad en los datos privados cifrados.
 
 ***
 
-## Escenario 10:
+## Escenario 10: Disponibilidad
+### Descripción:
+El sistema debe estar disponible un 95% del tiempo, dejando el 5% para mantenimientos y eventualidades.
+### Afecta:
+Desempeño, rendimiento, acceso a base de datos, infraestructura.
+### Origen del estimulo:
+Mantenimientos o fallos imprevistos.
+### Estímulo:
+Un fallo o mantenimiento que requiere deshabilitar el servidor al público.
+### Entorno:
+Cambio repentino de las condiciones óptimas del servidor a una afectación.
+### Artefacto:
+Test de disponibilidad y cálculo de tiempo offline.
+### Respuesta:
+Tiempo online y offline
+### Medida de respuesta:
+Se espera un tiempo online igual o mayor al 95% si pasa. En otro caso, no pasa
