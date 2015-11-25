@@ -36,4 +36,8 @@ Formulario de registro de usuarios con posibilidad de registrarse con redes soci
 Mensaje de confirmación, ya sea positiva o negativa, eso depende si cumple con las validaciones del formulario. Validaciones como, correo, nombre de usuario no existente, aceptación de los términos de uso.
 Medida de la Respuesta
 El servidor debe registrar, validar y notificar su registro.
+![Imagen de registro](https://github.com/slopezv2/Unilearn/blob/master/Escenarios/registro.png)
+***
+
+## Escenario 3: Seguridad en los cuestionarios
 
