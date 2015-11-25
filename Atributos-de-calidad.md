@@ -84,3 +84,23 @@ En menos de tres segundos, se deben efectuar los cambios necesarios en la base d
 
 ***
 
+## Escenario 5: Retroalimentación para el estudiante
+### Descripción:
+Cada usuario posee la opción de ver el resultado de los ejercicios que ha realizado. Se necesita que el servidor bajo estrés (aproximadamente 5000 usuarios en línea a la vez) pueda mostrar la retroalimentación al usuario.
+## Afecta:
+Desempeño, rendimiento.
+### Origen del Estímulo
+El deseo del usuario por saber cómo va en determinado curso.
+### Estímulo:    
+El usuario selecciona la opción Perfil de su menú.
+### Entorno:  
+El sistema está bajo carga pico de aproximadamente 5000 (dicha cantidad puede cambiar debido a que es un número ideal lejano de la realidad) usuarios a la vez, pero el usuario tiene una conexión rápida.
+### Artefacto:
+Test de respuesta bajo estrés para el sistema y base de datos
+### Respuesta:    
+Si cumple, debería de mostrar los resultados de un usuario. Si el sistema colapsó, debería mostrar una página de error.
+### Medida de la Respuesta:
+Si cumple, debería de mostrar los resultados de un usuario con un retraso no mayor a 10 segundos. Si no, podría demorar más de 10 segundos o es que el sistema colapsó.
+
+***
+
