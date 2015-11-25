@@ -1,5 +1,5 @@
 # Atributos de calidad
-
+Para relatar mejor los atributos del proyecto, se usarán escenarios.
 ***
 
 ## Escenario 1: Interactividad pre-indentificación
@@ -17,3 +17,23 @@ Validación interna si el usuario está logueado, por medio de consultas a la se
 ![Respuesta para Escenario 1](https://github.com/slopezv2/Unilearn/blob/master/Escenarios/tryAgain.png)
 ### Medida de la respuesta:
 EL mensaje para el registro siempre debe aparecer cuando un usuario sin registro realice una actividad
+
+***
+## Escenario 2: Registrarse
+### Descripción:
+La aplicación debe propiciar un registro rápido para el usuario, quien podría decidir registrarse desde su smartphone.
+### Afecta:
+Usuario, integridad de información, interfaz de usuario, validaciones internas.
+### Origen del Estímulo:
+Usuario  
+### Estímulo:    
+Seleccionar la opción de registrar que saldrá si el usuario no está logueado. También si se realizó una actividad y se presenta el Escenario #1.  
+### Entorno:
+Conexión a internet desde cualquier dispositivo y no está registrado. 
+### Artefacto    
+Formulario de registro de usuarios con posibilidad de registrarse con redes sociales (Facebook, Google, Twitter). Llamadas a los servidores de las aplicaciones para  petición de datos . 
+### Respuesta:
+Mensaje de confirmación, ya sea positiva o negativa, eso depende si cumple con las validaciones del formulario. Validaciones como, correo, nombre de usuario no existente, aceptación de los términos de uso.
+Medida de la Respuesta
+El servidor debe registrar, validar y notificar su registro.
+
