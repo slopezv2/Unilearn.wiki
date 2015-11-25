@@ -102,5 +102,28 @@ Si cumple, debería de mostrar los resultados de un usuario. Si el sistema colap
 ### Medida de la Respuesta:
 Si cumple, debería de mostrar los resultados de un usuario con un retraso no mayor a 10 segundos. Si no, podría demorar más de 10 segundos o es que el sistema colapsó.
 
+![Imagen de consulta pefil](https://github.com/slopezv2/Unilearn/blob/master/Escenarios/perfil.png)
 ***
-
+## Escenario 8: Creación de un grupo
+### Descripción:
+Cuando un usuario de tipo profesor llena el formulario para crear un curso este se debe ver
+reflejado en el sistema con la creación un nuevo grupo y permitirle al dueño la posibilidad de
+modificarlo.
+### Afecta:
+Desempeño, Autenticidad, Robustez de contenidos de la plataforma.
+### Origen del Estímulo:
+Un usuario de tipo profesor llena el formulario para crear un grupo del panel de control.
+### Estímulo:
+Crear un curso para luego añadir estudiantes y ponerles ejercicios.
+### Entorno:
+Debe ser un usuario logueado de tipo profesor (o superior [admin]) en el panel de
+control en el formulario de creación de grupos.
+### Artefacto:
+Test de respuesta bajo estrés para el sistema y base de datos
+### Respuesta:
+El sistema lanza una alerta del resultado de la operación y de ser exitosa el cambio se ve reflejado con la puesta del grupo en el panel.
+### Medida de la Respuesta:
+Si el curso se crea exitosamente debe aparecer inmediatamente en el panel y el
+usuario ha de poder entrar al mismo a hacer cambios.
+![imagen grupo ejemplo ](https://github.com/slopezv2/Unilearn/blob/master/Escenarios/grupo.png)
+***
