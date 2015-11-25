@@ -87,7 +87,7 @@ En menos de tres segundos, se deben efectuar los cambios necesarios en la base d
 ## Escenario 5: Retroalimentación para el estudiante
 ### Descripción:
 Cada usuario posee la opción de ver el resultado de los ejercicios que ha realizado. Se necesita que el servidor bajo estrés (aproximadamente 5000 usuarios en línea a la vez) pueda mostrar la retroalimentación al usuario.
-## Afecta:
+### Afecta:
 Desempeño, rendimiento.
 ### Origen del Estímulo
 El deseo del usuario por saber cómo va en determinado curso.
@@ -104,7 +104,7 @@ Si cumple, debería de mostrar los resultados de un usuario con un retraso no ma
 
 ![Imagen de consulta pefil](https://github.com/slopezv2/Unilearn/blob/master/Escenarios/perfil.png)
 ***
-## Escenario 8: Creación de un grupo
+## Escenario 6: Creación de un grupo
 ### Descripción:
 Cuando un usuario de tipo profesor llena el formulario para crear un curso este se debe ver
 reflejado en el sistema con la creación un nuevo grupo y permitirle al dueño la posibilidad de
@@ -125,5 +125,7 @@ El sistema lanza una alerta del resultado de la operación y de ser exitosa el c
 ### Medida de la Respuesta:
 Si el curso se crea exitosamente debe aparecer inmediatamente en el panel y el
 usuario ha de poder entrar al mismo a hacer cambios.
+
 ![imagen grupo ejemplo ](https://github.com/slopezv2/Unilearn/blob/master/Escenarios/grupo.png)
 ***
+
