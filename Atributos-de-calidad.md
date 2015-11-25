@@ -62,4 +62,25 @@ Se realizarán pruebas para intentar inyectar por la URL una modificación en la
 
 ***
 
-## Escenario 4
+## Escenario 4: Pasar de ser estudiante a maestro
+### Descripción: 
+Un usuario común, después de haber manejado la plataforma un tiempo, decide que quiere entrar en la red de maestros de Unilearn, así que comprá el paquete para serlo. 
+### Afecta: 
+Usabilidad, integridad, desempeño, accesibilidad.	
+### Origen del Estímulo
+Un usuario compra el paquete Profesor en la tienda.
+### Estímulo:    
+El usuario presiona el botón comprar paquete.
+### Entorno:    
+Plataforma,en condiciones de uso normales.
+### Artefacto:    
+Perfil de usuario que será modificado.
+### Respuesta:
+El usuario obtiene más permisos de los que tenía antes, los cuales le permiten crear cursos y modificarlos.
+### Medida de la Respuesta:
+En menos de tres segundos, se deben efectuar los cambios necesarios en la base de datos para que el perfil de usuario obtenga los permisos que se adquieren al comprar el paquete de profesor. Dichos permisos deben estar funcionales a partir de dichos tres segundos.
+
+![Imagen cambio de rol](https://github.com/slopezv2/Unilearn/blob/master/Escenarios/cambio.png)
+
+***
+
