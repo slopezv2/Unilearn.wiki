@@ -1,4 +1,4 @@
-**## Diagrama de clases**
+**Diagrama de clases**
 
 ![](https://www.assembla.com/spaces/eafit-pi1-2015-1-unilearn/documents/aAMhV2cIer5ykZacwqjQWU/download/aAMhV2cIer5ykZacwqjQWU)
 
