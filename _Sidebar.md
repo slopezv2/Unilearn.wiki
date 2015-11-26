@@ -6,3 +6,4 @@
 * **[Vista general de arquitectura](https://github.com/slopezv2/Unilearn/wiki/Vista-general-de-la-aplicaci%C3%B3n)**
 * **[Vista de implementación](https://github.com/slopezv2/Unilearn/wiki/Vista-de-implementaci%C3%B3n)**
 * **[Vista de interacción](https://github.com/slopezv2/Unilearn/wiki/Vista-de-interacci%C3%B3n)**
+* **[Vista lógica](https://github.com/slopezv2/Unilearn/wiki/Vista-l%C3%B3gica)**
