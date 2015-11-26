@@ -23,8 +23,13 @@
 ## Tipo de aplicación
 **RIA: Rich Internet Application**
 Unilearn es una aplicación de internet enriquecida lo que permite acceder tanto a recursos de la máquina, como procesar información desde el servidor. A continuación se explicarán algunas razones para la elección de este tipo de aplicación.
+
 * Cuando se trata de plataformas educativas de apoyo, es muy importante que el usuario se vea interesado en usar frecuentemente la aplicación. Una forma de lograr esto es por medio de "Gamification" con lo que se logra motivar al usuario a aprender para obtener más puntos. La gamification implica ejecución de animaciones y actividades variadas dentro de la presentación que, de no ser porque vaya a correr en el cliente, sería muy costoso para el servidor hacer esa parte.
+
 * La plataforma requiere para explotar su máximo potencial acceder a servicios de los dispositivos como renderizado, geolocación, almacenamiento, etc. Con la finalidad de brindarle una experiencia más real de aprendizaje a la persona.
+
 * Separar la presentación en el sentido de que corra desde el explorador web y no que esté instalada dentro del cliente, facilita labores de mantenimiento y se preserva una estética parecida independiente del dispositivo.
+
 * La facilidad para implementar cambios de lógica de negocio o cálculos dentro del servidor no afectaría o muy poco la presentación o lo visible por el usuario.
+
 * Una aplicación de internet enriquecida no cierra las puertas al desarrollo específico de la presentación para una plataforma en específico
