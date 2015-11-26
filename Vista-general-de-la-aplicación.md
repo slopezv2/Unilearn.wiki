@@ -33,3 +33,14 @@ Unilearn es una aplicación de internet enriquecida lo que permite acceder tanto
 * La facilidad para implementar cambios de lógica de negocio o cálculos dentro del servidor no afectaría o muy poco la presentación o lo visible por el usuario.
 
 * Una aplicación de internet enriquecida no cierra las puertas al desarrollo específico de la presentación para una plataforma en específico
+
+## Patrón general
+Los componentes del proyecto se encuentran separados por recursos, cada recurso se divide en modelo, vista y controlador. Por lo que es posible afirmar que se implementa HMVC. Lo que se busca con este patrón dentro del proyecto es:
+
+* Mayor modularización para reducir las dependencias entre las partes.
+
+* Organización jerarquica para cada elemento o recurso de la aplicación.
+
+* Reusabilidad entre los módulos de la aplicación
+
+Aunque HMVC es el patrón predominante en la estructura interna, la plataforma está concebida para seguir la arquitectura orientada a servicios (SOA) dado que la conexión entre la presentación y el servidor es por medio de servicios consumibles lo que facilita la implementación de nuevas presentaciones y proporciona seguridad al no exponer directamente la lógica de negocio.
