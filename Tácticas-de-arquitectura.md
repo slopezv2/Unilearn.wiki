@@ -1,1 +1,0 @@
-# Tácticas de arquitectura
