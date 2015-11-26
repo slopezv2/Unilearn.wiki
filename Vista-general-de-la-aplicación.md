@@ -3,4 +3,4 @@
 ***
 
 ## Diagrama de contexto
-![Nope](http://i.imgur.com/TAGaLN9.jpg)
+![Diagrama de contexto](https://github.com/slopezv2/Unilearn/blob/master/DiagramaContexto.png)
