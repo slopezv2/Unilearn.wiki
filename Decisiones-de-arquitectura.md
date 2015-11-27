@@ -18,4 +18,6 @@
 
 8. **Internacionalización de la aplicación:** En la plataforma se manejara en la base de datos una estructura en la cual un texto sea una variable y dependiendo del idioma se le asigne el valor (el texto traducido correspondiente). En ambas implementaciones para soportar todos los diferentes idiomas se usará codificación UTF-8 (Unicode) para que interprete todos los caracteres correctamente.
 
-9.
+9. **Seguridad de la aplicación y la plataforma:** Las peticiones y los datos personales tanto que reciba como que envíe el servidor se enviaran cifradas y tendrá como clave una variable no-estática pero si recuperable de forma que no se pueda encontrar un patrón en el cifrado de las mismas. para ello se han analizado varios algoritmo potenciales a utilizar. Otro apartado es que este tipo de peticiones e intercambios deben hacerse sobre HTTPS (sea con SSL o TLS).
+
+10. **Disponibilidad:** Para esto se tomaron dos decisiones cruciales: la primera, la contratación de un servidor que garantice el “95% Uptime” o más; y la segunda, la implementación de la plataforma del lado del servidor en el lenguaje Python. Al ser posible que ocurran errores de tipos (al tener tipado dinámico), u otros, se debe implementar el manejo de excepciones y errores para cada parte del código factible a fallos.
